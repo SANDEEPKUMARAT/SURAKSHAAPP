@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "641341526317",
+    "project_id": "surakshasafe0511-abe27",
+    "storage_bucket": "surakshasafe0511-abe27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641341526317:android:10b6321cf6c0d2d4ba83a4",
+        "android_client_info": {
+          "package_name": "com.suraksha_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBPHYGkaZdEjZ5wZqlb2jB9uYeGfapf3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
