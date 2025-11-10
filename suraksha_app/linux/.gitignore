@@ -1,5 +1,5 @@
-flutter/ephemeral
 # Flutter/Dart/Pub related
+flutter/ephemeral
 .dart_tool/
 .packages
 .pub-cache/
